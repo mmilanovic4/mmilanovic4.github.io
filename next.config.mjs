@@ -3,6 +3,7 @@ import { generateRSS } from "./scripts/rss.js";
 const nextConfig = {
   reactCompiler: true,
   output: "export",
+  agentRules: false,
   compiler: {
     removeConsole: process.env.NODE_ENV === "production",
   },
@@ -11,6 +12,7 @@ const nextConfig = {
   },
   experimental: {
     inlineCss: true,
+    agentUpgrade: false,
   },
 };
 
