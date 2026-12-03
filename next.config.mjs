@@ -12,7 +12,7 @@ const nextConfig = {
   },
   experimental: {
     inlineCss: true,
-    agentUpgrade: false,
+    agentUpgrade: "security",
   },
 };
 
