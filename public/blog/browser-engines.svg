@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" width="760" height="346" role="img" aria-label="Firefox, Tor Browser and LibreWolf run on Gecko, Safari, Orion and GNOME Web on WebKit, and Chrome, Edge, Opera, Brave, Vivaldi and Samsung Internet on Blink">
+  <style>
+    .be text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .be-node-title { font-size: 13px; font-weight: 600; }
+    .be-node-sub { font-size: 12px; }
+    .be-chip { font-size: 12px; }
+  </style>
+
+  <rect x="0" y="0" width="760" height="346" fill="#ffffff"/>
+
+  <g class="be">
+    <rect x="30" y="30" width="220" height="178" rx="8" fill="#faf5ff" stroke="#8250df" stroke-width="1"/>
+    <text class="be-node-title" x="140" y="52" text-anchor="middle" dominant-baseline="central" fill="#4c2889">Gecko</text>
+    <text class="be-node-sub" x="140" y="72" text-anchor="middle" dominant-baseline="central" fill="#6639ba">with SpiderMonkey</text>
+
+    <rect x="42" y="94" width="196" height="28" rx="6" fill="#ffffff" stroke="#c297ff" stroke-width="1"/>
+    <text class="be-chip" x="140" y="108" text-anchor="middle" dominant-baseline="central" fill="#4c2889">Firefox</text>
+    <rect x="42" y="130" width="196" height="28" rx="6" fill="#ffffff" stroke="#c297ff" stroke-width="1"/>
+    <text class="be-chip" x="140" y="144" text-anchor="middle" dominant-baseline="central" fill="#4c2889">Tor Browser</text>
+    <rect x="42" y="166" width="196" height="28" rx="6" fill="#ffffff" stroke="#c297ff" stroke-width="1"/>
+    <text class="be-chip" x="140" y="180" text-anchor="middle" dominant-baseline="central" fill="#4c2889">LibreWolf</text>
+
+    <rect x="270" y="30" width="220" height="178" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1"/>
+    <text class="be-node-title" x="380" y="52" text-anchor="middle" dominant-baseline="central" fill="#0a3069">WebKit</text>
+    <text class="be-node-sub" x="380" y="72" text-anchor="middle" dominant-baseline="central" fill="#185fa5">with JavaScriptCore</text>
+
+    <rect x="282" y="94" width="196" height="28" rx="6" fill="#ffffff" stroke="#54aeff" stroke-width="1"/>
+    <text class="be-chip" x="380" y="108" text-anchor="middle" dominant-baseline="central" fill="#0a3069">Safari</text>
+    <rect x="282" y="130" width="196" height="28" rx="6" fill="#ffffff" stroke="#54aeff" stroke-width="1"/>
+    <text class="be-chip" x="380" y="144" text-anchor="middle" dominant-baseline="central" fill="#0a3069">Orion</text>
+    <rect x="282" y="166" width="196" height="28" rx="6" fill="#ffffff" stroke="#54aeff" stroke-width="1"/>
+    <text class="be-chip" x="380" y="180" text-anchor="middle" dominant-baseline="central" fill="#0a3069">GNOME Web</text>
+
+    <rect x="510" y="30" width="220" height="286" rx="8" fill="#ffeff7" stroke="#bf3989" stroke-width="1"/>
+    <text class="be-node-title" x="620" y="52" text-anchor="middle" dominant-baseline="central" fill="#772057">Blink</text>
+    <text class="be-node-sub" x="620" y="72" text-anchor="middle" dominant-baseline="central" fill="#99286e">with V8</text>
+
+    <rect x="522" y="94" width="196" height="28" rx="6" fill="#ffffff" stroke="#ff80c8" stroke-width="1"/>
+    <text class="be-chip" x="620" y="108" text-anchor="middle" dominant-baseline="central" fill="#772057">Chrome</text>
+    <rect x="522" y="130" width="196" height="28" rx="6" fill="#ffffff" stroke="#ff80c8" stroke-width="1"/>
+    <text class="be-chip" x="620" y="144" text-anchor="middle" dominant-baseline="central" fill="#772057">Edge</text>
+    <rect x="522" y="166" width="196" height="28" rx="6" fill="#ffffff" stroke="#ff80c8" stroke-width="1"/>
+    <text class="be-chip" x="620" y="180" text-anchor="middle" dominant-baseline="central" fill="#772057">Opera</text>
+    <rect x="522" y="202" width="196" height="28" rx="6" fill="#ffffff" stroke="#ff80c8" stroke-width="1"/>
+    <text class="be-chip" x="620" y="216" text-anchor="middle" dominant-baseline="central" fill="#772057">Brave</text>
+    <rect x="522" y="238" width="196" height="28" rx="6" fill="#ffffff" stroke="#ff80c8" stroke-width="1"/>
+    <text class="be-chip" x="620" y="252" text-anchor="middle" dominant-baseline="central" fill="#772057">Vivaldi</text>
+    <rect x="522" y="274" width="196" height="28" rx="6" fill="#ffffff" stroke="#ff80c8" stroke-width="1"/>
+    <text class="be-chip" x="620" y="288" text-anchor="middle" dominant-baseline="central" fill="#772057">Samsung Internet</text>
+  </g>
+</svg>
