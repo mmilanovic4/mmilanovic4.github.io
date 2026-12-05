@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 272" width="760" height="272" role="img" aria-label="Deno 1.0 replaced the tooling, the runtime and the ecosystem at once, Bun replaced the tooling and the runtime and kept the Node ecosystem">
+  <style>
+    .dvb text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .dvb-title { font-size: 17px; font-weight: 600; fill: #24292f; }
+    .dvb-new { fill: #faf5ff; stroke: #8250df; stroke-width: 1; }
+    .dvb-kept { fill: #ffffff; stroke: #8c959f; stroke-width: 1; }
+    .dvb-name-new { font-size: 13px; font-weight: 600; fill: #4c2889; }
+    .dvb-sub-new { font-size: 12px; fill: #6639ba; }
+    .dvb-tag-new { font-size: 12px; font-weight: 600; fill: #8250df; }
+    .dvb-name-kept { font-size: 13px; font-weight: 600; fill: #24292f; }
+    .dvb-sub-kept { font-size: 12px; fill: #57606a; }
+    .dvb-tag-kept { font-size: 12px; font-weight: 600; fill: #57606a; }
+    .dvb-divider { stroke: #d0d7de; stroke-width: 1; }
+  </style>
+
+  <rect x="0" y="0" width="760" height="272" fill="#ffffff"/>
+
+  <g class="dvb">
+    <text class="dvb-title" x="30" y="44">Deno 1.0</text>
+
+    <rect class="dvb-new" x="30" y="66" width="320" height="52" rx="8"/>
+    <text class="dvb-name-new" x="46" y="87">Tooling</text>
+    <text class="dvb-sub-new" x="46" y="105">fmt, lint and test built in</text>
+    <text class="dvb-tag-new" x="334" y="96" text-anchor="end">replaced</text>
+
+    <rect class="dvb-new" x="30" y="128" width="320" height="52" rx="8"/>
+    <text class="dvb-name-new" x="46" y="149">Runtime</text>
+    <text class="dvb-sub-new" x="46" y="167">Rust, V8, native TypeScript</text>
+    <text class="dvb-tag-new" x="334" y="158" text-anchor="end">replaced</text>
+
+    <rect class="dvb-new" x="30" y="190" width="320" height="52" rx="8"/>
+    <text class="dvb-name-new" x="46" y="211">Ecosystem</text>
+    <text class="dvb-sub-new" x="46" y="229">URL imports, no package.json</text>
+    <text class="dvb-tag-new" x="334" y="220" text-anchor="end">replaced</text>
+
+    <line class="dvb-divider" x1="380" y1="30" x2="380" y2="242"/>
+
+    <text class="dvb-title" x="410" y="44">Bun</text>
+
+    <rect class="dvb-new" x="410" y="66" width="320" height="52" rx="8"/>
+    <text class="dvb-name-new" x="426" y="87">Tooling</text>
+    <text class="dvb-sub-new" x="426" y="105">package manager, test runner, bundler</text>
+    <text class="dvb-tag-new" x="714" y="96" text-anchor="end">replaced</text>
+
+    <rect class="dvb-new" x="410" y="128" width="320" height="52" rx="8"/>
+    <text class="dvb-name-new" x="426" y="149">Runtime</text>
+    <text class="dvb-sub-new" x="426" y="167">Zig, JavaScriptCore</text>
+    <text class="dvb-tag-new" x="714" y="158" text-anchor="end">replaced</text>
+
+    <rect class="dvb-kept" x="410" y="190" width="320" height="52" rx="8"/>
+    <text class="dvb-name-kept" x="426" y="211">Ecosystem</text>
+    <text class="dvb-sub-kept" x="426" y="229">npm, node_modules, Node APIs</text>
+    <text class="dvb-tag-kept" x="714" y="220" text-anchor="end">kept</text>
+  </g>
+</svg>
