@@ -35,7 +35,7 @@ row. The discount is from a price almost nobody is charged.
 NordVPN Basic runs the same play with bigger numbers, shown in euros from
 here: **€3.49** a month, **€94.23** for the first 27 months, then
 **€139.08** a year — all before VAT. That's **€11.59** a month, **3.3**
-times the intro price against Surfshark's **2.6**.
+times the intro price against Surfshark's **2.6** (**$7.90** vs **$2.99**).
 
 To Nord's credit, the renewal price is printed right under the offer on the
 pricing page and again at checkout. And its **69%** badge is honest almost
