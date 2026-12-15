@@ -46,7 +46,7 @@ own it.
 yarn --version
 ```
 
-`1.x` — you're on Classic. `2.x`, `3.x`, or `4.x` — Berry.
+`1.x` — you're on Classic. `2.x`, `3.x` or `4.x` — Berry.
 
 ## The bigger picture
 

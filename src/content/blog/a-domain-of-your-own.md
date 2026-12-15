@@ -119,7 +119,7 @@ handles HTTP(S); mail servers need to read the raw TXT record directly.
 ## Setting up email routing on Cloudflare
 
 You want an address like `hello@milos.fyi`, but you don't want to run a
-mailserver, pay for a mailbox, or hand your real inbox to every signup form
+mailserver, pay for a mailbox or hand your real inbox to every signup form
 online. **Cloudflare Email Routing** solves this: it receives mail for your
 domain and forwards it to an inbox you already have. Free, same dashboard.
 

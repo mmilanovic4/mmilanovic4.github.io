@@ -27,7 +27,7 @@ The range is the part nobody mentions up front. Every JR line, the Tokyo
 Metro, buses, most private railways. Then everything that isn't transport:
 konbini, vending machines, coin lockers at stations, taxis, drugstores,
 fast food, a surprising number of restaurants. One card, half a dozen
-unrelated industries, and the same gesture for all of them.
+unrelated industries and the same gesture for all of them.
 
 What makes that possible is the chip. Suica runs on **FeliCa**, a
 contactless standard Sony shipped in the nineties, and the money is stored

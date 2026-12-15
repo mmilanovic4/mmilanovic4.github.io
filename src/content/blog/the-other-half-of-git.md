@@ -121,7 +121,7 @@ git log main..dev --author="Miloš" --grep="AUTH-" --oneline --no-merges -- src/
 
 Log narrows things down to a SHA. `git show` is what you run once you have
 one — plain for the message, metadata and full diff, `--stat` for just the
-list of files it touched, and the colon form to print a file exactly as it
+list of files it touched and the colon form to print a file exactly as it
 was at that commit, without checking anything out. That path is read from
 the root of the repository rather than from wherever you're standing, so a
 relative one needs a `./` in front of it:

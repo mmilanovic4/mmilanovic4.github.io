@@ -264,7 +264,7 @@ exactly how long that stage took, no separate tool required.
 curl fetches. It doesn't parse, format or visualize — and it was never
 supposed to. It pipes into whatever does that job better.
 
-**jq** turns a JSON response into something readable, filterable, or just
+**jq** turns a JSON response into something readable, filterable or just
 the one field actually needed:
 
 ```bash

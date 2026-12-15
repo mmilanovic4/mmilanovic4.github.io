@@ -109,7 +109,7 @@ The old way of reaching something at home is to open a port on the router,
 forward it to an internal address and hope nothing else finds it — a
 service left open to every scanner on the internet whether or not it was
 ever meant to be found. On a tailnet there's nothing to expose in the first
-place. The service listens on the machine, the machine is in the network,
+place. The service listens on the machine, the machine is in the network
 and other devices reach it by name — as far as the policy file allows. Mine
 currently allows no device-to-device traffic at all; opening one port on
 one machine would be one more rule, not a port forward.
@@ -140,7 +140,7 @@ the network, here it's the app's problem.
 
 **Taildrop** might be the best of the small features. Send Files gets
 enabled in the admin console, macOS wants the client allowed under
-`System Settings > General > Login Items & Extensions > Sharing`, and after
+`System Settings > General > Login Items & Extensions > Sharing` and after
 that it's an entry in the share menu like any other — right click on the
 desktop, Share on the phone, pick Tailscale, pick the device. On Linux
 there's no share menu, just `tailscale file cp` and `tailscale file get`.

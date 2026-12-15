@@ -108,7 +108,7 @@ close/minimize/zoom buttons picked up the glass treatment and a small
 bounce when you drag them, and on day one it read as motion added to the
 one part of the window that never needed any. A few weeks in, I don't have
 a case against them. They're the right size, they're still three colors in
-the same corner they've been in since forever, and the bounce only shows up
+the same corner they've been in since forever and the bounce only shows up
 when you're already deliberately messing with them. Not everything that
 moves is noise. I just assume it is until proven otherwise.
 
