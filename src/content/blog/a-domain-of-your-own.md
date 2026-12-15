@@ -2,7 +2,7 @@
 title: "A domain of your own"
 date: "2026-06-22"
 description: "Hosting, redirects and a mailbox that isn't one — all from one domain on Cloudflare."
-tags: ["web", "network"]
+tags: ["network", "privacy", "web"]
 ---
 
 You rent almost everything online — your handle on a platform, your
