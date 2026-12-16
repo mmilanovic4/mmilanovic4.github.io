@@ -9,12 +9,12 @@ I opened Instagram to manage my two-factor authentication and found out
 that what I'd been calling an Instagram account was now a profile inside a
 Meta Account. I didn't sign up for one. It was just there.
 
-![Meta, WhatsApp and Instagram — AI illustration](/blog/meta-account.webp "1600x800")
+![Meta, WhatsApp and Instagram](/blog/meta-account.webp "1600x800")
 
-To me, Meta has always been a company that makes several products —
-Facebook, WhatsApp, Instagram. Separate apps, separate accounts and one
-company behind them that I never had to think about. Opening the two-factor
-settings was the moment I had to.
+To me, Meta has always been the parent company behind Facebook, WhatsApp
+and Instagram. Separate apps, separate accounts, all under the same
+corporate umbrella. I never had to think about the company behind them.
+Opening the two-factor settings was the moment I had to.
 
 ## From account to profile
 
