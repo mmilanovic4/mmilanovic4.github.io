@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { CursorDemo } from "./cursor-demo";
+import { Email, EmailThread, Highlight } from "./email";
 import { LoopVideo } from "./loop-video";
 
 // Root-relative and without a file extension: another page on this site,
@@ -56,6 +57,9 @@ const Caption = ({ children }) => (
 export const mdxComponents = {
   // Components a post can use as `<Name />` on a line of its own.
   CursorDemo,
+  Email,
+  EmailThread,
+  Highlight,
   a: ({ href, ...props }) =>
     isInternalPage(href) ? (
       <Link href={href} {...props} />
@@ -143,6 +147,14 @@ export const mdxComponents = {
     </div>
   ),
   figure: (props) => <figure className="my-4" {...props} />,
+  // A quote set apart from the text. An attribution under it is an all-italic
+  // line, so it gets the muted note style from `p` above.
+  blockquote: (props) => (
+    <blockquote
+      className="my-6 border-l-2 border-gray-300 pl-4 md:pl-5 dark:border-gray-600 [&>p:last-child]:mb-0"
+      {...props}
+    />
+  ),
   ul: (props) => (
     <ul
       className="mb-4 list-disc pl-5 text-sm leading-loose md:text-base lg:text-lg"

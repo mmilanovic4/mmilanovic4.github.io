@@ -29,7 +29,8 @@ Personal site and blog, served at https://milos.fyi from GitHub Pages. Next.js 1
 ## Blog posts
 
 - Front matter: `title`, `date` (`"YYYY-MM-DD"`), `description`, `tags` (array). Follow an existing post.
-- When editing a post, change only what was asked and keep the author's voice, personal observations and opinions. Don't touch `date`.
+- When editing a post, change only what was asked and keep the author's voice, personal observations and opinions. Don't touch `date`. Wording the author wrote or approved stays as it is unless they ask for a rewrite.
+- No serial (Oxford) comma in the author's own text: "A, B and C", not "A, B, and C", unless leaving it out makes the sentence ambiguous. A comma between two independent clauses stays. Quotes and quoted correspondence keep their original wording and punctuation.
 - External facts, statistics and benchmarks need a reliable source. Never invent a citation or a result.
 - Diagrams are hand-written SVGs in `public/blog/` with no title or subtitle inside the image: the alt text already renders as a caption under it. Content starts 30px from the top and the viewBox is no taller than the content. Side-by-side comparisons keep one short label per panel, nothing more.
 

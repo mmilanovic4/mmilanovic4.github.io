@@ -1,5 +1,6 @@
 export * from "./container";
 export * from "./cursor-demo";
+export * from "./email";
 export * from "./footer";
 export * from "./header";
 export * from "./loop-video";
