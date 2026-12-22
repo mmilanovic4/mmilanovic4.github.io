@@ -105,14 +105,12 @@ another one that replaced both. Every one of them sounded certain.
 Not knowing whether a username can be changed isn't the problem. Answering
 anyway is.
 
-In 2017, the Computer History Museum asked Michal Kosinski for his favorite
-piece of advice. His answer:
+In a
+[2017 interview](https://computerhistory.org/blog/ai-social-media-data-politics-collide-with-stanford-gsbs-dr-michal-kosinski/),
+the Computer History Museum asked Michal Kosinski for his favorite piece of
+advice. His answer:
 
 > If you think education is expensive, try ignorance.
->
-> _From an
-> [interview with Michal Kosinski](https://computerhistory.org/blog/ai-social-media-data-politics-collide-with-stanford-gsbs-dr-michal-kosinski/)
-> published by the Computer History Museum on June 6, 2017_
 
 In this case, the cost of ignorance was relatively low: a handful of
 unnecessary emails over a username that couldn't be changed. One honest
