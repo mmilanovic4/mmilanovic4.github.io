@@ -82,7 +82,7 @@ questioned anyone's intentions. I pointed out a contradiction and asked
 which of the two answers was true.
 
 Customer support addressed an emotion I hadn't expressed. There's something
-funny about emotional reassurance from someone who has just given me two
+funny about emotional reassurance from someone who has just given me
 conflicting answers about their own product. It's customer support in
 reverse: create the problem, assume the customer is frustrated by it, then
 apologize for the frustration.
@@ -112,10 +112,14 @@ advice. His answer:
 
 > If you think education is expensive, try ignorance.
 
-In this case, the cost of ignorance was relatively low: a handful of
-unnecessary emails over a username that couldn't be changed. One honest
-"I'm not sure" would still have cost less than two confident answers that
-contradict each other.
+The real cost of ignorance in customer support isn't the time spent
+exchanging unnecessary emails. It's the loss of trust in the information
+you're given.
+
+My request was trivial, but what if I had contacted Suunto about something
+more consequential? Having received three different answers to a simple
+question about a username, why should I trust the first answer to a more
+complicated one?
 
 ## When the process becomes the purpose
 
