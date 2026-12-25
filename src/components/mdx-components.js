@@ -101,13 +101,14 @@ export const mdxComponents = {
 
     // A paragraph that is nothing but emphasis (`_Added Sep 30, 2026._`) is a
     // note about the text, not part of it, so it gets the same muted, one-step
-    // smaller treatment as the post date and image captions.
+    // smaller treatment as the post date and image captions. The wider gap
+    // above sets an update apart from the end of the post.
     const isNote = childArray.length === 1 && childArray[0]?.type === "em";
 
     if (isNote) {
       return (
         <p
-          className="text-muted mb-4 text-xs md:text-sm lg:text-base"
+          className="text-muted mt-10 mb-4 text-xs md:text-sm lg:text-base"
           {...props}
         >
           {children}

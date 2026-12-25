@@ -19,7 +19,7 @@ request.
 
 The first reply was promising:
 
-<Email from="Suunto Customer Support" to="Miloš" excerpt>
+<Email from="Suunto Customer Support" to="me" excerpt>
 
 We will be happy to assist you with this request. Our Support Team will
 handle the username change and check the availability of your preferred
@@ -32,7 +32,7 @@ happy with and waited for the change.
 
 It didn't come. The next reply said something else:
 
-<Email from="Suunto Customer Support" to="Miloš" excerpt>
+<Email from="Suunto Customer Support" to="me" excerpt>
 
 Additionally, <Highlight>due to privacy and data protection
 reasons</Highlight>, we do not have access to modify or manually change
@@ -42,7 +42,7 @@ usernames on customers' accounts.
 
 That wasn't what the first reply said, so I asked a specific question:
 
-<Email from="Miloš" to="Suunto Customer Support" direction="out" excerpt>
+<Email from="me" to="Suunto Customer Support" direction="out" excerpt>
 
 Could you please escalate my request to the technical team and confirm
 whether a username change is technically impossible or simply restricted by
@@ -56,7 +56,7 @@ I'm writing to isn't allowed to make it.
 
 The answer:
 
-<Email from="Suunto Customer Support" to="Miloš" excerpt>
+<Email from="Suunto Customer Support" to="me" excerpt>
 
 Unfortunately, this is a system limitation rather than a restriction
 specific to our Customer Support permissions. We are also unable to make
@@ -68,7 +68,7 @@ Fair enough. That could have been the first reply.
 
 But there was one more sentence in that email:
 
-<Email from="Suunto Customer Support" to="Miloš" excerpt>
+<Email from="Suunto Customer Support" to="me" excerpt>
 
 I understand your <Highlight>frustration</Highlight> and appreciate you
 bringing this to our attention.
@@ -148,3 +148,18 @@ my weight, gender and date of birth. I hadn't asked about those either.
 
 Maybe I should have asked how to change my weight. I might have ended up
 with a new username.
+
+_Update — December 25, 2026_
+
+<Email from="Suunto Customer Support" to="me" excerpt>
+
+This is an automatic reminder that your support case will be closed soon
+due to inactivity.
+
+[…]
+
+<Highlight>No action is needed if your issue is resolved.</Highlight>
+
+</Email>
+
+The conversation is closed. The username remains.
