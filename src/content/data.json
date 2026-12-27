@@ -82,10 +82,18 @@
     {
       "id": "orbx",
       "name": "orbx",
-      "description": "A lightweight CLI toolkit for developers — encryption, encoding, network diagnostics and everyday utilities, all from the terminal.",
-      "stack": ["Go", "Cobra"],
+      "description": "A CLI toolkit with 40+ commands for encryption, encoding, network diagnostics and everyday tasks. A single binary for macOS, Linux and Windows.",
+      "stack": ["Go", "Cobra", "GoReleaser"],
       "href": "https://github.com/mmilanovic4/orbx",
       "logo": "/projects/orbx.svg"
+    },
+    {
+      "id": "obelisk",
+      "name": "obelisk",
+      "description": "A personal dashboard for my own data, starting with fitness: activity tracking, a calendar and JSON import, with passkey-only sign-in.",
+      "stack": ["Next.js", "Better Auth", "Prisma", "PostgreSQL", "shadcn/ui"],
+      "private": true,
+      "logo": "/projects/obelisk.svg"
     }
   ],
   "uses": [
