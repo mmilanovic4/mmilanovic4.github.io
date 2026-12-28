@@ -90,7 +90,7 @@
     {
       "id": "obelisk",
       "name": "obelisk",
-      "description": "A personal dashboard for my own data, starting with fitness: activity tracking, a calendar and JSON import, with passkey-only sign-in.",
+      "description": "A self-hosted dashboard for your own data, starting with fitness: activities, exercise history, personal records and training statistics.",
       "stack": ["Next.js", "Better Auth", "Prisma", "PostgreSQL", "shadcn/ui"],
       "private": true,
       "logo": "/projects/obelisk.svg"
