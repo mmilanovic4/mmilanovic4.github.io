@@ -12,8 +12,8 @@ burned CDs and DVDs, sold by street vendors. Steam didn't launch until
 or even knew how to do.
 
 It was also what I consider the golden age of first-person shooters:
-_Half-Life_, _Counter-Strike_, _Quake_ and _Return to Castle Wolfenstein_.
-The last one meant something more to me.
+_Half-Life_, _Counter-Strike_, _Tactical Ops: Assault on Terror_ and
+_Return to Castle Wolfenstein_. The last one meant something more to me.
 
 ## The memory that never faded
 
