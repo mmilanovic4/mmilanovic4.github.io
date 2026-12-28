@@ -2,7 +2,7 @@
 title: "Places in Tokyo that feel like Night City"
 date: "2026-11-04"
 description: "Kabukichō, Shibuya and Kamakura through the eyes of someone who played Cyberpunk 2077 first."
-tags: ["culture"]
+tags: ["culture", "gaming"]
 ---
 
 Night City is in California, but part of it came from Tokyo. When CD
