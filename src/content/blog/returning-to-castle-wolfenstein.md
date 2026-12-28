@@ -23,8 +23,8 @@ him and my sister.
 
 I remember us making fun of each other whenever one of us got scared in the
 crypt levels. After years of _Resident Evil_, what we found terrifying back
-then seems almost comical. I also remember how much we used the kick, on
-everything from furniture to unsuspecting Nazis, simply because we could.
+then seems almost comical. I also remember kicking just about everything
+the game allowed us to, from furniture to Nazis.
 
 It wasn't necessarily the game itself that made those moments special. It
 was the company.
