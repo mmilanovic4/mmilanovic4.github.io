@@ -80,20 +80,20 @@
       "logo": "/projects/forge.svg"
     },
     {
+      "id": "obelisk",
+      "name": "obelisk",
+      "description": "A self-hosted dashboard for your own data, starting with fitness: activities, exercise history, personal records and training statistics.",
+      "stack": ["Next.js", "Better Auth", "Prisma", "PostgreSQL", "shadcn/ui"],
+      "href": "https://github.com/mmilanovic4/obelisk",
+      "logo": "/projects/obelisk.svg"
+    },
+    {
       "id": "orbx",
       "name": "orbx",
       "description": "A CLI toolkit with 40+ commands for encryption, encoding, network diagnostics and everyday tasks. A single binary for macOS, Linux and Windows.",
       "stack": ["Go", "Cobra", "GoReleaser"],
       "href": "https://github.com/mmilanovic4/orbx",
       "logo": "/projects/orbx.svg"
-    },
-    {
-      "id": "obelisk",
-      "name": "obelisk",
-      "description": "A self-hosted dashboard for your own data, starting with fitness: activities, exercise history, personal records and training statistics.",
-      "stack": ["Next.js", "Better Auth", "Prisma", "PostgreSQL", "shadcn/ui"],
-      "private": true,
-      "logo": "/projects/obelisk.svg"
     }
   ],
   "uses": [

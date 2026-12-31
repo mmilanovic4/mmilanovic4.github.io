@@ -11,23 +11,6 @@ export const metadata = createMetadata({
   },
 });
 
-function ProjectName({ project }) {
-  return (
-    <>
-      {project.logo && (
-        <Image
-          src={project.logo}
-          alt={project.name}
-          width={20}
-          height={20}
-          className="h-4 w-4 shrink-0 lg:h-5 lg:w-5"
-        />
-      )}
-      {project.name}
-    </>
-  );
-}
-
 export default function Projects() {
   return (
     <Container>
@@ -39,23 +22,23 @@ export default function Projects() {
               key={project.id}
               className="flex flex-col items-start gap-2 border-b border-gray-200 pb-4 last:border-b-0 dark:border-gray-700"
             >
-              {project.private ? (
-                <div className="flex items-center gap-2 text-sm font-semibold md:text-base lg:text-lg">
-                  <ProjectName project={project} />
-                  <span className="text-muted text-xs font-normal md:text-sm">
-                    private
-                  </span>
-                </div>
-              ) : (
-                <a
-                  href={project.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-accent inline-flex items-center gap-2 text-sm font-semibold hover:underline md:text-base lg:text-lg"
-                >
-                  <ProjectName project={project} />
-                </a>
-              )}
+              <a
+                href={project.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-accent inline-flex items-center gap-2 text-sm font-semibold hover:underline md:text-base lg:text-lg"
+              >
+                {project.logo && (
+                  <Image
+                    src={project.logo}
+                    alt={project.name}
+                    width={20}
+                    height={20}
+                    className="h-4 w-4 shrink-0 lg:h-5 lg:w-5"
+                  />
+                )}
+                {project.name}
+              </a>
               <p className="text-xs md:text-sm lg:text-base">
                 {project.description}
               </p>
