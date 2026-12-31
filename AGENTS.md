@@ -49,9 +49,9 @@ Personal site and blog, served at https://milos.fyi from GitHub Pages. Next.js 1
 
 ## Dependencies
 
-- `package-lock.json` is never committed (gitignored), not even to work around a broken release. The deploy runs `npm install` on a clean runner, so every deploy builds with the latest versions the ranges in `package.json` allow.
-- The local `package-lock.json` keeps the local tree where it was, so a new release can break the deploy before it breaks anything locally. `npm outdated` lists the direct dependencies the deploy would get newer versions of (the "Wanted" column).
-- `.github/workflows/compatibility.yml` runs the same fresh install, lint, Prettier check and build every Monday and on demand, without deploying. When it fails, a new release broke something: find it in the "List resolved versions" step and pin it.
+- `package-lock.json` is committed. The deploy and every clone install the versions it records. Commit it together with every `package.json` change.
+- `npm outdated` lists the direct dependencies with newer versions. Updating one means raising its range in `package.json` and the lockfile together.
+- `.github/workflows/compatibility.yml` installs from the lockfile, then runs lint, Prettier check and build every Monday and on demand, without deploying.
 - When a new release breaks something, pin the last working version in `package.json` (`overrides` for a transitive dependency). The commit that pins it says why, and the pin goes once upstream is fixed.
 - Ask before adding a dependency or changing a declared version or range. Dependabot covers GitHub Actions only.
 - When a Next.js upgrade reminder shows up, report it with the command to run instead of upgrading.
